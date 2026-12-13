@@ -1,0 +1,34 @@
+---
+concord_version: 1
+id: find-an-answered-structured-question
+type: story
+title: "Find the answer someone gave to a structured question"
+status: proposed
+owners:
+  - razzeee
+capabilities:
+  - product
+relationships:
+  - type: part-of
+    target: ../features/workbench-thread-search.md
+  - type: depends-on
+    target: find-and-open-a-new-message.md
+---
+
+# Find the answer someone gave to a structured question
+
+## Description
+
+A teammate searching for a decision can find the structured question and the answer a participant actually submitted. Opening the result shows that exchange with the prompt and answer clearly distinguished.
+
+## Acceptance criteria
+
+- Once answered, project the question text and the selected or free-text answer as one searchable exchange within seconds. Terms may match across the prompt and submitted answer. Use the answer time for recency.
+- Identify the answering participant and distinguish their answer from the agent's prompt. Pending questions, unselected choices, and raw tool data do not contribute matches.
+- Use the same interpretation and stable exchange identity when reading an existing journal and when processing a new answer. Opening the link after reload still resolves the visible exchange.
+- Exercise HTTP search and link resolution for selected and free-text answers and a replayed journal; verify no duplicate result or match on an unselected option.
+- In the browser, answer “Keep the legacy importer,” find the exchange, and open it. Verify the same search does not return a different exchange where those words appeared only as a rejected option.
+
+## Source
+
+[Original record](https://github.com/razzeee/Concord/blob/f0f8c006bda604b7dba5561ddbb9d8da79432b8b/.scratch/workbench-thread-search/issues/04-find-an-answered-structured-question.md) records the tracker status as `ready-for-agent`.
