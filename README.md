@@ -29,6 +29,8 @@ Use `razzeee` as the initial owner until the team assigns each Story. Select the
 
 ### Portable hosting
 
+[Hosted Concord](context/product/decisions/hosted-concord.md) records the agreed service model, ownership rules and funding constraints.
+
 Follow the [hosting decision](context/product/decisions/portable-hosting.md) and [registration policy](context/product/requirements/private-by-default.md). Establish the upgrade check first.
 
 - [Upgrade a private installation without opening registration](context/product/stories/upgrade-private-installation.md)
