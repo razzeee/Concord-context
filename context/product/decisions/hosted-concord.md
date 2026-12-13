@@ -39,7 +39,7 @@ Use the team's Git host. Follow [Git onboarding](git-onboarding.md) for reposito
 
 People can collaborate, browse indexed code, review changes and work with designs without connecting a personal runner. Show which operations need a runner. Support scheduled work with frequency and concurrency limits.
 
-Personal runners connect outbound and require explicit, revocable workspace authorization. Workspace membership alone grants no machine access. Support personal API keys, provider-permitted subscription authentication and local models. Keep credentials private by default. Allow runner-local secrets and inference without uploading secret values. Design a private execution option that keeps application source on user infrastructure and explains what metadata leaves it.
+Use [standard runner execution](runner-execution.md) for the pilot. Support personal API keys, provider-permitted subscription authentication and local models. Keep runner-local credentials on the device. Defer private execution mode.
 
 ## Operating limits
 
