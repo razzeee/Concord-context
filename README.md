@@ -21,11 +21,18 @@ Start with the [first delivery](context/delivery/plans/pilot.md) and [Copy the r
 
 The baseline is [Concord at f0f8c006](https://github.com/razzeee/Concord/tree/f0f8c006bda604b7dba5561ddbb9d8da79432b8b). Each imported Story links to the original scope, discussion and verification notes. The tracker called completed work `completed`. Those Stories are archived here, even where an old checklist still has empty boxes. Proposed Stories need a check against current code before scheduling. The tracker can lag implementation.
 
-The two active decisions reflect the application repository's architecture records. The [code review decision](context/product/decisions/keep-code-review-on-pi-durable.md) explains why the rejected RevEngine integration is absent. The [qualification record](context/delivery/acceptance-evidence/qualification-record.md) describes an earlier build.
+The [code review decision](context/product/decisions/keep-code-review-on-pi-durable.md) explains why the rejected RevEngine integration is absent. The [qualification record](context/delivery/acceptance-evidence/qualification-record.md) describes an earlier build.
 
 Use `razzeee` as the initial owner until the team assigns each Story. Select the application repository in the workspace before starting work. Repository IDs belong to that workspace.
 
 ## Proposed Stories
+
+### Portable hosting
+
+Follow the [hosting decision](context/product/decisions/portable-hosting.md) and [registration policy](context/product/requirements/private-by-default.md). Establish the upgrade check first.
+
+- [Upgrade a private installation without opening registration](context/product/stories/upgrade-private-installation.md)
+- [Open and close public registration deliberately](context/product/stories/opt-in-registration.md)
 
 ### [Service operation and recovery](context/product/features/operations.md)
 
