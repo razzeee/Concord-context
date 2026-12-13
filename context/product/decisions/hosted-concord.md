@@ -35,7 +35,7 @@ Default to private. Follow the [public workspace decision](public-workspaces.md)
 
 ## Hosted resources
 
-Use the team's Git host. Offer to create a private context repository with starter guidance and skills or connect an existing one. Support GitHub, GitLab and Forgejo. Connect external Penpot instances. Preserve bundled options for self-hosting.
+Use the team's Git host. Follow [Git onboarding](git-onboarding.md) for repository setup and provider permissions. Support [contribution proposals](contribution-proposals.md) without a Git account. Connect external Penpot instances. Preserve bundled options for self-hosting.
 
 People can collaborate, browse indexed code, review changes and work with designs without connecting a personal runner. Show which operations need a runner. Support scheduled work with frequency and concurrency limits.
 
