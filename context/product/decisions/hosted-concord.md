@@ -51,7 +51,9 @@ Show hosted artifact usage per workspace, excluding Git content. Warn as usage a
 
 Schedule background work fairly across the installation. Limit concurrent operations and slow expensive jobs, including scheduled runs, before disrupting ordinary collaboration. If reliability or the cost of continued hosting puts service at risk, optimize infrastructure first. Temporarily pause new registrations if needed. Protect existing users' access, data, exports and migration options.
 
-Retain authored content, conversations and evidence until explicitly deleted. Automatically reclaim only reproducible caches, rebuildable indexes and temporary execution environments. Preserve the journals needed to resume work. Require advance notice of permanent deletion. Support moving repositories, context, skills and conversation history between hosted and self-hosted installations.
+Retain authored content, conversations and evidence until explicitly deleted. Automatically reclaim only reproducible caches, rebuildable indexes and temporary execution environments. Preserve the journals needed to resume work. Require advance notice of permanent deletion.
+
+Defer workspace export, import and moves between installations. Neither the pilot nor public registration requires these features. Preserve existing installation backups and recovery.
 
 Collect operational metrics without code, prompts, conversations or secrets. Make product analytics optional. Self-hosted installations send no telemetry by default.
 
