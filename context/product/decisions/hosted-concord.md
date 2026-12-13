@@ -31,9 +31,7 @@ Follow the [workspace ownership decision](workspace-ownership.md) for membership
 
 GitHub organizations, GitLab groups and Forgejo organizations are external sources of repository access. Linking one does not create Concord membership. Membership synchronization is optional.
 
-Support every combination of public and private application and context repositories. Keep workspace visibility independent. Default to private. A maintainer can publish selected artifacts for anonymous readers while keeping others private in Concord. Explain that Concord cannot conceal material already published in public Git.
-
-Let maintainers separately enable suggestions, comments and proposed context changes for registered contributors. Maintainers retain publication control.
+Default to private. Follow the [public workspace decision](public-workspaces.md) for anonymous access, contributions, moderation and opt-in federation.
 
 ## Hosted resources
 
