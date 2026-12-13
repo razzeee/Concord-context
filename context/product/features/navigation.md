@@ -17,6 +17,10 @@ relationships:
 
 Members can find permitted actions and see what changed after using them.
 
+## For review
+
+- [Find a way back from a 404 or 500](../stories/error-pages.md)
+
 ## Historical scope
 
 - [Add account-level dark mode](../stories/add-account-dark-mode.md)
