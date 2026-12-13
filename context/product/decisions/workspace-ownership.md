@@ -33,13 +33,43 @@ Organizations can require publication review and restrict public visibility, AI 
 
 ## Transfer
 
-A personal owner or organization Owner can offer a transfer to another person or organization. The destination owner must accept. Both parties see the resulting visibility, membership, policy and resource changes. The sender can cancel before acceptance.
+A personal owner or organization Owner can offer a transfer to another person or organization. The workspace remains fully usable until the destination owner accepts. The sender can withdraw the offer. Unaccepted offers expire after seven days without changing access.
+
+Show both parties the resulting visibility, membership, policy and resource changes. Recheck them at acceptance and before changing ownership. If the consequences change materially, show the differences and require renewed confirmation.
 
 Keep the visibility setting. Highlight that all destination members can read a private organization workspace. Resolve incompatible policies before completing the transfer. Preserve permitted direct roles and remove access inherited from the source organization. Show the previous personal owner's default workspace administrator role and allow the destination to change it.
 
-Keep workspace identifiers, URLs, Stories, drafts, shared conversation history, pending questions and attribution. Leave external Git ownership unchanged and verify destination repository access. Disable personal credentials, personal runners and inherited resources until their owners explicitly authorize use under the new ownership.
+### Handover
 
-Pause schedules and block new runs during handover. Invalidate outstanding execution approvals. Wait for in-flight operations to reach a safe stopping point before changing ownership. Revalidate permissions and resources before resuming work.
+Record transfer progress in PostgreSQL. Acceptance starts the handover. The original owner remains responsible until Concord changes ownership, membership and applicable policies together in one transaction. Exactly one person or organization owns the workspace at any time.
+
+Pause schedules and block new agent runs and external writes. Allow authorized reads and prevent conflicting edits and permission changes during finalization. Apply security revocations immediately. Let active operations reach a verified safe stopping point before changing ownership. Show participants the transfer status, blockers and who can resolve them. Restrict sensitive details to authorized people.
+
+After acceptance, either party can cancel until ownership changes. Reconcile outstanding work and recheck permissions before resuming under the original owner. After ownership changes, reversal requires a new transfer.
+
+### Interrupted transfers
+
+After a restart, upgrade, rollback or lost response, check the recorded owner and transfer progress. Use the existing job system to resume safe internal steps automatically from the last verified state. Never repeat a command, Git push, proposal submission or other external action to replace a missing acknowledgement.
+
+An idle offline runner does not block transfer. If work might still be running, wait for evidence that it stopped and establish the outcome of external writes. A timeout or disconnect proves neither. On reconnection, automatically reconcile original operation IDs, both command journals and receipts. Check the Pi Durable journal before resuming a Workbench thread.
+
+If a machine is permanently unavailable, independently verify that it cannot continue execution, revoke affected credentials and reconcile external effects. Identify affected threads, working copies and pending results. Require explicit acknowledgement of potential loss before proceeding. Acknowledgement cannot replace proof that execution is safe.
+
+Instance administrators can assist with recovery locally without a hosted service or automatic access to workspace content. Record their justification. They cannot override transfer consent or execution safety.
+
+### After ownership changes
+
+Keep workspace identifiers, URLs, Stories, drafts, shared conversations, findings, synchronized outputs, pending questions and attribution. Apply the new access rules. Personal conversations stay private.
+
+Keep Git and Penpot references and historical mappings. Leave external ownership and permissions unchanged. Recheck individual Git access before exposing private repository content, indexes or derived results. Require valid Penpot authorization for protected design material and synchronization.
+
+Credentials, secrets and runners stay with their owners. Require fresh grants for their use. Remove access inherited from the previous organization, including provider configurations, skills and policies. Keep references for repair without retaining access. Apply destination policies and permissions immediately. Check each shared resource's own grants.
+
+Invalidate outstanding execution approvals but retain their history. Preserve schedules, configuration and past runs. Let authorized users resume schedules after checking permissions and dependencies. Never automatically replay missed runs.
+
+Resume a pending question only after verifying the execution journal, runner grant and participant access. Without the journal, keep the synchronized question and conversation readable to authorized users. Explain why execution cannot resume and let them start a new thread with available context.
+
+Keep an audit history with the workspace covering offers, acceptance, cancellation, recovery, ownership changes and resource invalidations. Record actors and times without exposing secrets or unrelated private data. Show the new owner disconnected resources, unavailable repositories, paused schedules, missing execution state and required authorizations. Link to existing repair actions where available.
 
 ## Revocation and recovery
 
