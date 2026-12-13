@@ -27,7 +27,7 @@ Support GitHub and GitLab sign-in alongside passwords and OIDC. Signing in grant
 
 ## Ownership and visibility
 
-A person or a Concord organization can own a workspace. A person can transfer a workspace to an organization. Organizations can grant selected workspaces access to runners, provider configurations, skills and policies. Allow workspace restrictions and revocation.
+Follow the [workspace ownership decision](workspace-ownership.md) for membership, transfers and revocation. Organizations can grant selected workspaces access to runners, provider configurations, skills and policies.
 
 GitHub organizations, GitLab groups and Forgejo organizations are external sources of repository access. Linking one does not create Concord membership. Membership synchronization is optional.
 
