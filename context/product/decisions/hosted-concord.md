@@ -47,7 +47,7 @@ Aim to spend less than EUR 50 per month on the initial shared installation, excl
 
 Show hosted artifact usage per workspace, excluding Git content. Warn as usage approaches 1 GB and when it exceeds that amount. Keep uploads available and review excess usage manually. Apply abuse controls to invitations and resource use without pooling storage into a user or organization quota.
 
-Schedule background work fairly across the installation. Limit concurrent operations and slow expensive jobs, including scheduled runs, before disrupting ordinary collaboration. Pause new registrations only when service reliability is at risk.
+Schedule background work fairly across the installation. Limit concurrent operations and slow expensive jobs, including scheduled runs, before disrupting ordinary collaboration. If reliability or the cost of continued hosting puts service at risk, optimize infrastructure first. Temporarily pause new registrations if needed. Protect existing users' access, data, exports and migration options.
 
 Retain authored content, conversations and evidence until explicitly deleted. Automatically reclaim only reproducible caches, rebuildable indexes and temporary execution environments. Preserve the journals needed to resume work. Require advance notice of permanent deletion. Support moving repositories, context, skills and conversation history between hosted and self-hosted installations.
 
@@ -57,4 +57,4 @@ Collect operational metrics without code, prompts, conversations or secrets. Mak
 
 Use the same images and migrations for hosted and self-hosted Concord. Share the application, PostgreSQL and workers across hosted workspaces. Retain Fastify, React and the existing job system unless measurements justify a change.
 
-Keep all product capabilities available to self-hosters. Explore sponsorships, donations and paid operation of managed resources. Do not subsidize inference at launch. Plan for open source. Compare AGPL-3.0 with permissive options before choosing a license.
+Follow the [licensing and funding decision](licensing-and-funding.md). The maintainers cover pilot costs. Users supply their own inference. Keep every feature available on premises.

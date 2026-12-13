@@ -21,7 +21,7 @@ Apply these checks to each independently deployed change, including intermediate
 
 ## Same features on premises
 
-Ship the same images and migrations. An operator can enable every product feature using infrastructure they control. Never require a hosted Concord account, subscription, license key, entitlement service or connection to Concord-operated infrastructure. Charge for operating resources only. Hosted quotas and billing state cannot disable local resources.
+Ship the same images and migrations. An operator can enable every product feature using infrastructure they control. Never require a hosted Concord account, subscription, license key, entitlement service or connection to Concord-operated infrastructure. Hosted quotas cannot disable local resources.
 
 Keep authorization, operator policy and technical prerequisites in force. Explain unmet prerequisites and how an operator can provide them. Test both the UI and direct API with an authorized user. Test denial for an unauthorized user too.
 
