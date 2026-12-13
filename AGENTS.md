@@ -19,4 +19,4 @@ In Workbench, load the matching skill by name with `skill`. The first pilot Stor
 
 Follow the application repository's instructions for code and checks. Keep internal backlog work in Concord Stories. Create an external Forge issue only when asked. Get explicit permission for each pull request, public comment, posted review, label change and merge. A proposal, test result or agent finding cannot stand in for human approval.
 
-For hosting, authentication or deployment changes, read `portable-hosting` and `private-by-default`. Check `upgrade-private-installation` against the existing Compose path. Report missing upgrade evidence explicitly.
+For every rollout step, apply `rollout-parity` to planning, implementation and review. Require evidence for hosted production and on-premises upgrades before recommending promotion. Check `upgrade-private-installation` against the existing Compose path.
