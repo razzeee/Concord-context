@@ -31,7 +31,9 @@ Hosted administrators have no routine application access to private content. Req
 
 ## Capacity and outages
 
-Measure availability, latency, errors, database health, disk, memory, CPU, queues and estimated costs without recording content or secrets in metrics. Schedule background work fairly by workspace owner. Protect sign-in, reading, editing, saving, publication and recovery before indexing and scheduled work.
+Operators use their existing infrastructure for TLS termination, reverse proxies and monitoring where practical. They track availability, database health, disk, memory, CPU and estimated costs. Concord supplies application health, latency, error, queue and usage signals without recording content or secrets in metrics.
+
+Schedule background work fairly by workspace owner. Protect sign-in, reading, editing, saving, publication and recovery before indexing and scheduled work.
 
 Use these provisional disk thresholds on the hosted installation. Check them against actual growth and the free space needed to keep PostgreSQL healthy.
 
@@ -48,7 +50,11 @@ When a dependency fails, preserve drafts and pending work. Continue only operati
 
 ## Backups and recovery
 
-Use the existing coordinated backup procedure daily. Target at most 24 hours of data loss after a disaster and restoration within 24 hours. Keep two independent copies away from the production host and protect recovery keys separately. Retain seven daily and four weekly backups plus the last verified pre-upgrade backup.
+Installation operators schedule, encrypt, store, rotate, monitor, restore and verify backups with their own tools. They coordinate PostgreSQL, filesystem volumes, keys and separately operated services at a consistent recovery point. Self-hosters choose their own schedules and retention.
+
+Concord documents the required state and how to stop writes and resume safely. It supports compatible migrations, checks restored state against deletion records and reconciles interrupted jobs and execution journals before allowing further external effects.
+
+The hosted operator runs the existing coordinated backup procedure daily. Target at most 24 hours of data loss after a disaster and restoration within 24 hours. Keep two independent copies away from the production host and protect recovery keys separately. Retain seven daily and four weekly backups plus the last verified pre-upgrade backup.
 
 Restore into a disposable installation monthly and before significant storage changes or migrations. Verify sign-in, drafts, artifacts, pending questions and execution receipts. Apply the [rollout recovery rules](../requirements/rollout-parity.md) to individual releases. Explain which Git, Penpot and runner state their operators must back up separately. Synchronized history cannot recover unsynchronized work.
 
