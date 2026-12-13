@@ -33,13 +33,13 @@ Keep authorization, operator policy and technical prerequisites in force. Explai
 4. Exercise each affected feature on premises with its prerequisites supplied locally or by the operator. Check the existing default configuration separately. For example, exhausting hosted compute must not stop a configured instance runner or prevent repository publication.
 5. Test every supported intermediate version combination. When mixed versions are unsafe, drain affected services before upgrading. Introduce new structures first, migrate and verify existing data, then switch behavior. Remove obsolete structures in a later release.
 
-## Recovery while production has one user
+## Recovery by change risk
 
 - For ordinary changes that leave persistent state compatible, keep the previous working images available. Revert if needed. No per-release recovery plan or rehearsal is required.
 - Check database migrations for compatibility. Before a change that could lose or damage persistent data, take a verified backup and account for writes after the backup point.
 - Before a destructive or irreversible change, document and verify recovery with matching images, data, keys and journals. Test significant storage changes and migrations with a disposable restore.
 
-Reassess these rules before inviting the first external user. Keep periodic backup checks separate from release checks.
+Verify a complete restore before inviting the first external user. Keep periodic backup checks separate from release checks.
 
 ## During rollout
 

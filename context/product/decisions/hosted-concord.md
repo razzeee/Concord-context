@@ -21,7 +21,7 @@ These are product decisions for the hosted service. They describe the target, no
 
 ## Who can use it
 
-Start with an invitation-only pilot for individuals, open-source maintainers and small teams. Offer ongoing free collaboration with no workspace or seat limit. Open public signup only after independent verification of tenant isolation and abuse controls. Require verified identity, rate limits and safeguards against resource abuse.
+Start with an invitation-only pilot for individuals, open-source maintainers and small teams. Offer ongoing free collaboration with no workspace or seat limit. Follow the [registration and launch decision](registration-and-launch.md) before inviting external users or opening public signup.
 
 Support GitHub and GitLab sign-in alongside passwords and OIDC. Signing in grants no repository access.
 

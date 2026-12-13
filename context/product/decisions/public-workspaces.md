@@ -52,7 +52,7 @@ For each contribution type, allow immediate posting, approval of the first contr
 
 Support reporting, hiding comments, locking discussions and blocking contributors. Audit moderator actions at workspace and instance level. Allow moderators to silence or block remote actors and domains.
 
-When someone deletes their account, keep their public comments, replies, proposals and other published contributions visible at the same links and in the same threads. Credit **Ghost** in place of the former account. Account deletion must not publish private content or restore hidden, withdrawn or deleted contributions.
+Keep the author's usual display name during and after a suspension. Only account deletion changes the author to **Ghost**. Keep public comments, replies, proposals and other published contributions visible at the same links and in the same threads. Account deletion must not publish private content or restore hidden, withdrawn or deleted contributions.
 
 ## Federation after the pilot
 
