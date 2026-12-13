@@ -1,5 +1,20 @@
 # Concord product context
 
+## Try it in Workbench
+
+After synchronizing this repository, open a new thread against the Concord application. Type `$` to select a skill. Start with one of these prompts:
+
+- `$concord-story Check copy-review-revision against the current application. What still needs work?`
+- `$concord-impact Which Stories would a change to the revision Requirement affect?`
+- `$concord-deliver Implement copy-review-revision. Stop before opening a pull request.`
+- `$concord-verify Check the stale-head criterion for copy-review-revision in the disposable preview.`
+- `$concord-review Compare the current diff with copy-review-revision. Keep findings in this thread.`
+- `$concord-retro Where did we have to leave Concord during this delivery?`
+
+[Agent instructions](AGENTS.md) and [design guidance](DESIGN.md) apply across the workspace. The six Concord workflows live in [shared skills](.agents/skills). [Sync lockfile](skills-lock.json) covers the upstream writing skill. Concord reads the local workflows directly.
+
+## First delivery
+
 Start with the [first delivery](context/delivery/plans/pilot.md) and [Copy the reviewed revision](context/product/stories/copy-review-revision.md). This new proposal gives the team a small change to verify against a real pull request.
 
 ## How to read this snapshot
