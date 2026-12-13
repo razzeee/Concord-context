@@ -43,6 +43,8 @@ Use [standard runner execution](runner-execution.md) for the pilot. Support pers
 
 ## Operating limits
 
+Follow the [shared installation decision](shared-installation.md) for workspace isolation, capacity thresholds, backups and deletion.
+
 Aim to spend less than EUR 50 per month on the initial shared installation, excluding user-provided resources. Track usage and estimated cost per active workspace internally. Exceeding the target calls for a review, not a service cutoff. The pilot needs no billing system.
 
 Show hosted artifact usage per workspace, excluding Git content. Warn as usage approaches 1 GB and when it exceeds that amount. Keep uploads available and review excess usage manually. Apply abuse controls to invitations and resource use without pooling storage into a user or organization quota.

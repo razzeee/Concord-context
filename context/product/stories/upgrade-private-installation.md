@@ -32,4 +32,4 @@ As an operator, I want to upgrade with my existing Compose configuration and kee
 - On the upgraded instance and a fresh default install, anonymous visitors see no signup action on desktop or narrow screens. Opening the signup URL directly offers no form.
 - Submit an anonymous signup request directly to the API. Verify that no account, session, membership, verification email or provisioning job results. Repeat with forwarded headers and malformed registration settings.
 - Verify that an unknown OIDC identity cannot join when automatic provisioning is off. With provisioning explicitly enabled, check an allowed and a disallowed domain.
-- Restore the backup on another Linux host without provider services. Verify access, draft contents and the pending question against the backup point.
+- When `rollout-parity` requires a restore test, restore the backup on another Linux host without provider services. Verify access, draft contents and the pending question against the backup point.
