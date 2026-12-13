@@ -37,7 +37,9 @@ Offer a desktop application and headless CLI. Pair new devices through short-liv
 
 Group eligible runners into pools by capabilities such as architecture, GPU, browser support or memory. Show ownership, availability and potential costs before execution. Remember user preferences. For new work without a selection, check grants, repository access, required capabilities, trust, capacity and preferences. Never silently move work to a less trusted machine.
 
-Show devices, versions, capabilities, usage, active work, grants and recent failures centrally. Owners set CPU, memory, disk, concurrency and availability limits. Pausing stops new work and lets current tasks finish. Support signed updates with compatibility checks, idle upgrades and version pinning.
+Show connectivity, versions, capabilities, usage, active work, grants, configured limits and recent failures centrally. Owners set CPU, memory, disk, concurrency and availability limits. Pausing stops new work and lets current tasks finish. Leave host diagnostics and historical resource monitoring to the owner's tools.
+
+Publish signed releases for manual upgrades during the pilot. Check compatibility and support version pinning. Evaluate existing distribution mechanisms before considering automatic idle upgrades.
 
 Operators can set execution minutes, concurrency, storage and resource allowances for instance pools. Exhausting optional compute must not stop repository synchronization, indexing or publication. Preserve browser access to authorized browsing, product work, design, proposals and review without a personal runner.
 
