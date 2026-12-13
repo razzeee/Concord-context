@@ -79,6 +79,8 @@ Before removing a shared resource, show affected workspaces and schedules. Disab
 
 Keep at least one active human Owner per organization. Recommend two. Block departure, demotion or account deletion that would remove the last Owner. If all Owners become unavailable, an instance administrator can recover access after verifying identity, recording the reason and notifying existing Owners. Inactivity alone never transfers ownership.
 
-Require people to transfer or explicitly delete personal workspaces before deleting their accounts. Preserve attribution under a deleted-user identity. Require organizations to transfer or explicitly delete every workspace before deletion.
+People can delete their own accounts after transferring or explicitly deleting personal workspaces and resolving any last-Owner responsibilities. Require organizations to transfer or explicitly delete every workspace before deletion.
+
+Keep retained contributions under their existing access rules. Show **Ghost** as the author in Concord without the former name, handle, avatar or profile link. Explain before deletion that [public contributions remain visible](public-workspaces.md#participation-and-moderation).
 
 Consolidate ownership, membership, policy, resource grant and transfer events in the organization audit log. Record actor, time, action, resource and relevant changes without secret values.
