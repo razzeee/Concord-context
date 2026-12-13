@@ -21,7 +21,7 @@ These are product decisions for the hosted service. They describe the target, no
 
 ## Who can use it
 
-Start with an invitation-only pilot for individuals, open-source maintainers and small teams. Offer ongoing free collaboration with no workspace or seat limit. Open public signup only after independent verification of tenant isolation and abuse controls. Require verified identity, rate limits and resource quotas.
+Start with an invitation-only pilot for individuals, open-source maintainers and small teams. Offer ongoing free collaboration with no workspace or seat limit. Open public signup only after independent verification of tenant isolation and abuse controls. Require verified identity, rate limits and safeguards against resource abuse.
 
 Support GitHub and GitLab sign-in alongside passwords and OIDC. Signing in grants no repository access.
 
@@ -45,9 +45,13 @@ Personal runners connect outbound and require explicit, revocable workspace auth
 
 ## Operating limits
 
-Target less than EUR 50 per month for the initial shared installation, excluding user-provided resources. Measure cost per active workspace. Start with a provisional 1 GB of hosted artifacts per workspace, excluding Git content. Display usage and warn before limits. Resolve aggregate abuse controls before launch.
+Aim to spend less than EUR 50 per month on the initial shared installation, excluding user-provided resources. Track usage and estimated cost per active workspace internally. Exceeding the target calls for a review, not a service cutoff. The pilot needs no billing system.
 
-Reclaim rebuildable caches, indexes and temporary previews first. Preserve authored content and conversation history. Require advance notice of permanent deletion. Support moving repositories, context, skills and conversation history between hosted and self-hosted installations.
+Show hosted artifact usage per workspace, excluding Git content. Warn as usage approaches 1 GB and when it exceeds that amount. Keep uploads available and review excess usage manually. Apply abuse controls to invitations and resource use without pooling storage into a user or organization quota.
+
+Schedule background work fairly across the installation. Limit concurrent operations and slow expensive jobs, including scheduled runs, before disrupting ordinary collaboration. Pause new registrations only when service reliability is at risk.
+
+Retain authored content, conversations and evidence until explicitly deleted. Automatically reclaim only reproducible caches, rebuildable indexes and temporary execution environments. Preserve the journals needed to resume work. Require advance notice of permanent deletion. Support moving repositories, context, skills and conversation history between hosted and self-hosted installations.
 
 Collect operational metrics without code, prompts, conversations or secrets. Make product analytics optional. Self-hosted installations send no telemetry by default.
 
